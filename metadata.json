@@ -1,0 +1,5 @@
+{
+  "name": "Barbell Plate Calculator",
+  "description": "A precision plate loading assistant for weightlifters. Calculate the exact plate combination for any target weight or percentage, supporting both Metric and Imperial units with a balanced loading algorithm.",
+  "requestFramePermissions": []
+}
